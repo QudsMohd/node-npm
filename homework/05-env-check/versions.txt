@@ -12,4 +12,9 @@
 # versions.png is in the folder
 
 paste the result of node -v here
+PS C:\Users\Quds\node-npm\homework\05-env-check> node -v
+v26.15.1
+
 paste the result of npm -v here
+PS C:\Users\Quds\node-npm\homework\05-env-check> npm -v
+11.21.3
