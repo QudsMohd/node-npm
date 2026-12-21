@@ -11,10 +11,9 @@
 // node index.js  ->  Hello, Ana
 
 const userName = "Ana";
-const unused = 5;
 
 function greet(name) {
   return "Hello, " + name;
 }
 
-console.log(greet(username));
+console.log(greet(userName));

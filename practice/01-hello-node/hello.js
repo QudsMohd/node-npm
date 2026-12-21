@@ -11,3 +11,5 @@
 // node hello.js  ->  Hello, stranger!
 
 // your code
+let name1 = process.argv[2] || "stranger";
+console.log("Hello, " + name1 + "!");
